@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verholka Slot</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="winOverlay" class="win-overlay hidden" aria-hidden="true">
+    <div class="win-overlay__content">
+      <p class="win-overlay__label">MEGA WIN</p>
+      <h2 class="win-overlay__text">Ямадееееекудаааасаааааай</h2>
+    </div>
+  </div>
+
+  <main class="slot-app">
+    <h1 class="title">Verholka</h1>
+
+    <section class="panel stats">
+      <p>Balance: <span id="balance">$0.00</span></p>
+      <p>Current Bet: <span id="betValue">$100.00</span></p>
+      <p id="resultMessage" class="result neutral">Зроби депозит і крути слот</p>
+    </section>
+
+    <section class="panel deposit-panel">
+      <label for="depositInput">Deposit ($):</label>
+      <input id="depositInput" type="number" min="0" step="1" value="1000">
+      <button id="depositBtn" type="button">Deposit</button>
+    </section>
+
+    <section class="panel bet-panel">
+      <label for="betRange">Bet 0 - 10000$:</label>
+      <input id="betRange" type="range" min="0" max="10000" value="100">
+      <input id="betInput" type="number" min="0" max="10000" value="100">
+    </section>
+
+    <section class="slots" id="slots">
+      <div class="cell">
+        <div class="reel-track" id="reel0" aria-hidden="true"></div>
+        <span class="symbol" id="symbol0">A</span>
+      </div>
+      <div class="cell">
+        <div class="reel-track" id="reel1" aria-hidden="true"></div>
+        <span class="symbol" id="symbol1">A</span>
+      </div>
+      <div class="cell">
+        <div class="reel-track" id="reel2" aria-hidden="true"></div>
+        <span class="symbol" id="symbol2">A</span>
+      </div>
+    </section>
+    <p id="loseHint" class="lose-hint hidden">Зааай, крути больше, давай ти сможешь, я в тебя верю</p>
+
+    <button id="spinBtn" class="spin-btn" type="button">SPIN SLOT</button>
+
+    <section class="panel music-panel">
+      <h2>Music Player</h2>
+      <p id="trackTitle" class="track-title">Немає аудіо в папці</p>
+      <audio id="musicPlayer" controls preload="metadata"></audio>
+      <div class="music-controls">
+        <button id="prevTrackBtn" type="button">Prev</button>
+        <button id="toggleMusicBtn" type="button">Play</button>
+        <button id="nextTrackBtn" type="button">Next</button>
+      </div>
+    </section>
+
+    <section class="panel paytable">
+      <h2>Коефіцієнти (класичні)</h2>
+      <ul>
+        <li>777 x20</li>
+        <li>AAA x10</li>
+        <li>KKK x8</li>
+        <li>QQQ x6</li>
+        <li>JJJ x5</li>
+        <li>Будь-які 2 однакові x1.5</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
